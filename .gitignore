@@ -1,0 +1,19 @@
+.idea/
+.DS_Store
+.vscode/
+
+__pycache__/
+*.pyc
+
+Metrics/
+# Models/
+Evals/
+Images/
+
+Data_7/
+
+test_*.py
+
+*.bin
+# *.npz
+*.txt
